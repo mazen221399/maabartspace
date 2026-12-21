@@ -11,13 +11,13 @@ export default function WorkshopsPage() {
   instructor: "د. سراج علاف",
   date: "الخميس 10 ديسمبر 2026",
   time: "8:00 مساءً",
-  seats: "محاضرة حضورية مجانية",
+  seats: "انتهت",
   location: "مآب، مساحة فنية – الرياض",
   cover: "/images/workshops/1.jpg",
   description:
     "ضمن سلسلة «بناء المعرفة الفنية»، يقدم د. سراج علاف، خطاط محترف وحاصل على الدكتوراه في الذكاء الاصطناعي، محاضرة تناقش تحديات الإبداع الفني والأصالة والهوية والملكية الفكرية، وحدود العلاقة بين الفنان والآلة، من خلال تجربة «مُعاد» – أول أداة ذكاء اصطناعي للخطاطين. المحاضرة حضورية مجانية.",
-  registrationStatus: "open",
-  registerLink: "https://docs.google.com/forms/d/e/1FAIpQLSc4wTgxmk8uknB_3eR9yYYccggXcAdlfNt65V7mMNnydnhAww/viewform",
+  registrationStatus: "closed",
+  registerLink: "",
   images: [
     "/images/workshops/1.jpg",
     "/images/workshops/2.jpg",
