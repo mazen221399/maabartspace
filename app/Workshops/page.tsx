@@ -91,6 +91,53 @@ export default function WorkshopsPage() {
 
   const pastEvents = [
     {
+  title: "معرض جوهرة التاج",
+  date: "17 – 23 ديسمبر 2026",
+  cover: "/images/workshops/jc18.jpg",
+  description:
+    "احتفاءً باليوم العالمي للغة العربية، يأتي معرض «جوهرة التاج» في مآب، مساحة فنية، ليحتفي بجمال اللغة العربية وثرائها الثقافي والفني، بمشاركة نخبة من حملة لواء اللغة العربية من الفنانين والخطاطين والممارسين الثقافيين.\n\n" +
+    "يجمع المعرض بين فنون الخط العربي والفن التشكيلي والفن المفاهيمي والمحتوى الثقافي والمعرفي، في تجربة تتجاوز جماليات الحرف إلى استكشاف أبعاد اللغة وهويتها وإرثها الحضاري، وقدرتها المتجددة على الإلهام والتعبير والإبداع.\n\n" +
+    "يأتي المعرض تأكيدًا على مكانة اللغة العربية بوصفها إرثًا حضاريًا حيًا، ومصدرًا للإبداع الفني، وجسرًا للتواصل الثقافي بين الأجيال.\n\n" +
+    "المشاركون في المعرض: زكي الهاشمي، مازن أنديجاني، سراج علاف، محمد الصلحاني، عبيد باحميد، ريما الدخيل، سيما آل عبدالحي، رجاء الشافعي، نوران الحربي، يزيد آل حسن، أحمد عامر الأسمري، قعقاع عباس، وطلال المغربي.",
+  images: [
+    "/images/workshops/jc18.jpg",
+    "/images/workshops/jc1.jpg",
+    "/images/workshops/jc2.jpg",
+    "/images/workshops/jc3.jpg",
+    "/images/workshops/jc4.jpg",
+    "/images/workshops/jc5.jpg",
+    "/images/workshops/jc6.jpg",
+    "/images/workshops/jc7.jpg",
+    "/images/workshops/jc8.jpg",
+    "/images/workshops/jc9.jpg",
+    "/images/workshops/jc10.jpg",
+    "/images/workshops/jc11.jpg",
+    "/images/workshops/jc12.jpg",
+    "/images/workshops/jc13.jpg",
+    "/images/workshops/jc14.jpg",
+    "/images/workshops/jc15.jpg",
+    "/images/workshops/jc16.jpg",
+    "/images/workshops/jc17.jpg",
+    "/images/workshops/jc19.jpg",
+    "/images/workshops/jc20.jpg",
+    "/images/workshops/jc21.jpg",
+    "/images/workshops/jc22.jpg",
+    "/images/workshops/jc23.jpg",
+    "/images/workshops/jc24.jpg",
+    "/images/workshops/jc25.jpg",
+    "/images/workshops/jc26.jpg",
+    "/images/workshops/jc27.jpg",
+    "/images/workshops/jc28.jpg",
+    "/images/workshops/jc29.jpg",
+    "/images/workshops/jc30.jpg",
+    "/images/workshops/jc31.jpg",
+    "/images/workshops/jc32.jpg",
+    "/images/workshops/jc33.jpg",
+    "/images/workshops/jc34.jpg",
+    "/images/workshops/jc35.jpg",
+  ],
+},
+    {
       title: "ذاكرة رقمية",
       date: "22 – 24 أكتوبر 2026",
       cover: "/images/workshops/d27.jpg",
