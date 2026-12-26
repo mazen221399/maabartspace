@@ -340,7 +340,7 @@ export default function WorkshopsPage() {
           </p>
 
           <section>
-            <h2 className="section-title">الورش والفعاليات القادمة</h2>
+            <h2 className="section-title">الورش والفعاليات </h2>
 
             <div className="grid">
               {upcomingWorkshops.map((workshop, index) => (
