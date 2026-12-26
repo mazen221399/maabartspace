@@ -33,7 +33,7 @@ export default function WorkshopsPage() {
   instructor: "",
   date: "26 سبتمبر 2026",
   time: "من 7:00 مساءً إلى 9:30 مساءً",
-  seats: "تم إغلاق التسجيل لاكتمال العدد",
+  seats: "انتهت",
   location: "مآب - قرطبة، الرياض",
   cover: "/images/workshops/lino4.jpg",
   description:
@@ -64,7 +64,7 @@ export default function WorkshopsPage() {
       instructor: "مازن أنديجاني",
       date: "5، 6 و8 أغسطس 2026",
       time: "5:00 مساءً - 9:00 مساءً",
-      seats: "تم إغلاق التسجيل لاكتمال العدد",
+      seats: "انتهت",
       location: "مآب - قرطبة، الرياض",
       cover: "/images/workshops/hoa.jpg",
       description:
@@ -79,7 +79,7 @@ export default function WorkshopsPage() {
       instructor: "الفنانة آمنة يعقوب",
       date: "24 إلى 26 يونيو 2026",
       time: "من 6 مساءً إلى 8 مساءً",
-      seats: "تم إغلاق التسجيل لاكتمال العدد",
+      seats: "انتهت",
       location: "مآب - قرطبة، الرياض",
       cover: "/images/workshops/picaso1.jpg",
       description:
